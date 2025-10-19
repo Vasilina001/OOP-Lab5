@@ -1,0 +1,14 @@
+D:\Python\C#\CabelTV\bin\Debug\net9.0\CabelTV.exe
+D:\Python\C#\CabelTV\bin\Debug\net9.0\CabelTV.deps.json
+D:\Python\C#\CabelTV\bin\Debug\net9.0\CabelTV.runtimeconfig.json
+D:\Python\C#\CabelTV\bin\Debug\net9.0\CabelTV.dll
+D:\Python\C#\CabelTV\bin\Debug\net9.0\CabelTV.pdb
+D:\Python\C#\CabelTV\obj\Debug\net9.0\CabelTV.GeneratedMSBuildEditorConfig.editorconfig
+D:\Python\C#\CabelTV\obj\Debug\net9.0\CabelTV.AssemblyInfoInputs.cache
+D:\Python\C#\CabelTV\obj\Debug\net9.0\CabelTV.AssemblyInfo.cs
+D:\Python\C#\CabelTV\obj\Debug\net9.0\CabelTV.csproj.CoreCompileInputs.cache
+D:\Python\C#\CabelTV\obj\Debug\net9.0\CabelTV.dll
+D:\Python\C#\CabelTV\obj\Debug\net9.0\refint\CabelTV.dll
+D:\Python\C#\CabelTV\obj\Debug\net9.0\CabelTV.pdb
+D:\Python\C#\CabelTV\obj\Debug\net9.0\CabelTV.genruntimeconfig.cache
+D:\Python\C#\CabelTV\obj\Debug\net9.0\ref\CabelTV.dll
